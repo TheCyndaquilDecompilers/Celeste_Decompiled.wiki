@@ -1,0 +1,1 @@
+The Monocle directory is actually Celeste's framework/"engine" coded in C# using XNA (FNA or Monogame depending on the platform) and likely handles standard functions engines such as Unity, GameMaker or Godot. Classes in Celeste's source code frequently reference the Monocle directory in them.
