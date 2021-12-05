@@ -1,0 +1,1 @@
+The FMOD directory has code that handles FMOD support for the game audio, which includes sound effects and music. You can download the FMOD project for Celeste [here](https://www.fmod.com/download#demos) or use a tool such as [FMOD Bank Tools](https://forum.bigant.com/thread-5237.html) to directly extract it.
